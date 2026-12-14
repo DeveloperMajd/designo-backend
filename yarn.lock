@@ -2661,11 +2661,6 @@
   dependencies:
     "@types/node" "*"
 
-"@types/content-disposition@*":
-  version "0.5.8"
-  resolved "https://registry.npmjs.org/@types/content-disposition/-/content-disposition-0.5.8.tgz"
-  integrity sha512-QVSSvno3dE0MgO76pJhmv4Qyi/j0Yk9pBp0Y7TJ2Tlj+KCgJWY6qX7nnxCOLkZ3VYRSIk1WTxCvwUSdx6CCLdg==
-
 "@types/cookiejar@^2.1.5":
   version "2.1.5"
   resolved "https://registry.yarnpkg.com/@types/cookiejar/-/cookiejar-2.1.5.tgz#14a3e83fa641beb169a2dd8422d91c3c345a9a78"
@@ -2852,13 +2847,12 @@
   dependencies:
     "@types/koa" "*"
 
-"@types/koa@*", "@types/koa@^2.15.0":
-  version "2.15.0"
-  resolved "https://registry.npmjs.org/@types/koa/-/koa-2.15.0.tgz"
-  integrity sha512-7QFsywoE5URbuVnG3loe03QXuGajrnotr3gQkXcEBShORai23MePfFYdhz90FEtBBpkyIYQbVD+evKtloCgX3g==
+"@types/koa@*", "@types/koa@^2.15.4":
+  version "2.15.4"
+  resolved "https://registry.yarnpkg.com/@types/koa/-/koa-2.15.4.tgz#c48281dfab6bdc1ae4ed278e82b1a78d6e7015fe"
+  integrity sha512-WnEXJo9r+x6QBfF2L9moNyYosTgcc6+aA2J1ErVQenlca4aUO7rCsolpzWXdXQD3zLm04K2f8xM4NxQ++rLv7A==
   dependencies:
     "@types/accepts" "*"
-    "@types/content-disposition" "*"
     "@types/cookies" "*"
     "@types/http-assert" "*"
     "@types/http-errors" "*"
